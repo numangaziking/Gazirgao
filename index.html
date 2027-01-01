@@ -17,54 +17,20 @@ body{font-family:"Noto Sans Bengali","Kalpurush",sans-serif;background:#f2f4f3;c
 .card{background:#fff;border-radius:14px;padding:22px;width:100%;max-width:380px;box-shadow:0 2px 12px rgba(0,0,0,.08)}
 .card h1{color:#147a46;text-align:center;font-size:26px;margin-bottom:4px}
 .card p.sub{text-align:center;color:#666;font-size:14px;margin-bottom:16px}
-input,textarea{width:100%;padding:12px;border:1px solid #ccd;border-radius:10px;font-size:16px;margin-bottom:10px;font-family:inherit}
-textarea{resize:vertical}
+input{width:100%;padding:12px;border:1px solid #ccd;border-radius:10px;font-size:16px;margin-bottom:10px;font-family:inherit}
 button{font-family:inherit;cursor:pointer}
 .btn{width:100%;padding:12px;background:#147a46;color:#fff;border:none;border-radius:10px;font-size:16px}
 .btn:disabled{opacity:.6}
-.btn.small{width:auto;padding:10px 16px}
 .btn-link{background:none;border:none;color:#147a46;width:100%;padding:8px;font-size:14px}
 .msg-err{color:#c0392b;font-size:14px;margin-bottom:8px;min-height:18px}
 .note{font-size:12px;color:#888;margin-top:-4px;margin-bottom:10px}
 #appScreen{height:100%;display:flex;flex-direction:column}
-header{background:#147a46;color:#fff;padding:10px 14px;display:flex;align-items:center;justify-content:space-between;gap:8px;flex-shrink:0}
+header{background:#147a46;color:#fff;padding:10px 14px;display:flex;align-items:center;justify-content:space-between;gap:8px}
 .hTitle{font-weight:bold;font-size:18px}
 .hLoc{font-size:13px;opacity:.95}
 .logout{background:#fff;color:#147a46;border:none;border-radius:8px;padding:7px 10px;font-size:13px}
-#mainBody{flex:1;display:flex;min-height:0}
-.pane{flex:1;min-height:0;overflow-y:auto;padding:12px;display:none}
-.pane.active{display:block}
-.pane.chat-pane.active{display:flex;flex-direction:column;padding:0}
-.box{background:#fff;border-radius:14px;padding:14px;margin-bottom:12px;box-shadow:0 1px 6px rgba(0,0,0,.06)}
-.box h3{color:#147a46;margin-bottom:10px;font-size:17px}
-.row{display:flex;gap:8px;align-items:center;justify-content:space-between}
-.row2{display:flex;gap:8px}
-.row2 input{flex:1}
-.fileBtn{background:#e8f5ee;color:#147a46;padding:10px 14px;border-radius:10px;font-size:14px;cursor:pointer}
-.post-img-preview{width:100%;border-radius:10px;margin-bottom:10px}
-.noticeBanner{background:#147a46;color:#fff;border-radius:12px;padding:12px;margin-bottom:12px;font-size:14px}
-.noticeBanner small{opacity:.85}
-.paneTitle{color:#147a46;margin-bottom:10px;font-size:17px}
-.postCard{background:#fff;border-radius:14px;padding:14px;margin-bottom:12px;box-shadow:0 1px 6px rgba(0,0,0,.06)}
-.pHead{display:flex;gap:10px;align-items:center;margin-bottom:8px}
-.pHead .spacer{flex:1}
-.delBtn{background:#fdecea;color:#c0392b;border:none;border-radius:8px;padding:6px 8px;font-size:12px}
-.pText{white-space:pre-wrap;font-size:15px}
-.postImg{width:100%;border-radius:10px;margin-top:10px}
-.pActions{display:flex;gap:8px;margin-top:10px;border-top:1px solid #eef0ef;padding-top:10px}
-.actBtn{flex:1;background:#f2f4f3;border:none;border-radius:10px;padding:9px;font-size:14px}
-.actBtn.liked{background:#fdecea}
-.commentsBox{margin-top:10px;border-top:1px solid #eef0ef;padding-top:10px}
-.commentItem{font-size:14px;margin-bottom:6px;background:#f7f8f7;padding:7px 9px;border-radius:8px}
-.commentRow{display:flex;gap:8px;margin-top:8px}
-.commentRow input{margin:0;flex:1}
-.notifItem{background:#fff;border-radius:12px;padding:12px;margin-bottom:10px;font-size:14px;box-shadow:0 1px 6px rgba(0,0,0,.05)}
-.notifItem.unread{border-left:5px solid #147a46;background:#eef7f1}
-#bottomNav{background:#fff;border-top:1px solid #e3e6e4;display:flex;flex-shrink:0;padding-bottom:env(safe-area-inset-bottom)}
-.navBtn{flex:1;background:none;border:none;padding:8px 2px;font-size:12px;color:#555;line-height:1.35}
-.navBtn.active{color:#147a46;font-weight:bold}
-.badge{background:#e74c3c;color:#fff;border-radius:999px;padding:1px 7px;font-size:11px}
-aside{background:#fff;border-bottom:1px solid #e3e6e4;max-height:38%;display:flex;flex-direction:column;min-height:0;flex-shrink:0}
+.body{flex:1;display:flex;flex-direction:column;min-height:0}
+aside{background:#fff;border-bottom:1px solid #e3e6e4;max-height:36%;display:flex;flex-direction:column;min-height:0}
 aside h3{font-size:15px;padding:10px 14px;color:#147a46;border-bottom:1px solid #eef0ef}
 #memberList{overflow-y:auto}
 .member{display:flex;align-items:center;gap:10px;padding:10px 14px;cursor:pointer;border-bottom:1px solid #f3f4f3}
@@ -88,7 +54,7 @@ aside h3{font-size:15px;padding:10px 14px;color:#147a46;border-bottom:1px solid 
 #sendForm input{margin:0;flex:1;border-radius:20px}
 #sendForm button{width:auto;padding:0 18px;border-radius:20px;background:#147a46;color:#fff;border:none;font-size:15px}
 @media(min-width:700px){
-  .pane.chat-pane.active{flex-direction:row}
+  .body{flex-direction:row}
   aside{width:300px;max-height:none;border-bottom:none;border-right:1px solid #e3e6e4}
 }
 </style>
@@ -130,78 +96,21 @@ aside h3{font-size:15px;padding:10px 14px;color:#147a46;border-bottom:1px solid 
     <button class="logout" id="logoutBtn">লগআউট</button>
   </header>
 
-  <div id="mainBody">
+  <div class="body">
+    <aside>
+      <h3>গ্রামবাসীরা</h3>
+      <div id="memberList"></div>
+    </aside>
 
-    <section id="paneHome" class="pane active">
-      <div id="latestNotice" class="noticeBanner hidden"></div>
-      <div class="box">
-        <h3>🏠 হোম — পোস্ট করুন</h3>
-        <textarea id="postText" rows="3" placeholder="কিছু লিখুন..."></textarea>
-        <img id="postPreview" class="post-img-preview hidden" alt="">
-        <div class="row">
-          <label class="fileBtn">📷 ছবি বেছে নিন
-            <input type="file" id="postImage" accept="image/*" class="hidden">
-          </label>
-          <button class="btn small" id="postBtn">পোস্ট করুন</button>
-        </div>
-        <div id="postErr" class="msg-err"></div>
-      </div>
-      <div id="feed"><div class="empty">লোড হচ্ছে...</div></div>
+    <section class="chatWrap">
+      <div id="chatHead"><div class="cName">একজন সদস্য বেছে নিন</div></div>
+      <div id="messages"><div class="empty">তালিকা থেকে কাউকে বেছে নিয়ে মেসেজ শুরু করুন</div></div>
+      <form id="sendForm" class="hidden">
+        <input id="msgInput" placeholder="মেসেজ লিখুন..." autocomplete="off">
+        <button type="submit">পাঠান</button>
+      </form>
     </section>
-
-    <section id="paneEvent" class="pane">
-      <div class="box">
-        <h3>📅 নতুন ইভেন্ট</h3>
-        <input id="evTitle" placeholder="ইভেন্টের নাম">
-        <div class="row2">
-          <input id="evDate" type="date">
-          <input id="evTime" type="time">
-        </div>
-        <input id="evPlace" placeholder="জায়গা">
-        <textarea id="evDesc" rows="2" placeholder="বিবরণ (ঐচ্ছিক)"></textarea>
-        <div id="evErr" class="msg-err"></div>
-        <button class="btn" id="evBtn">ইভেন্ট যোগ করুন</button>
-      </div>
-      <h3 class="paneTitle">আসন্ন ইভেন্টসমূহ</h3>
-      <div id="eventList"><div class="empty">লোড হচ্ছে...</div></div>
-    </section>
-
-    <section id="paneNotif" class="pane">
-      <div class="box">
-        <h3>📢 নোটিশ / ঘোষণা দিন</h3>
-        <input id="ntTitle" placeholder="শিরোনাম">
-        <textarea id="ntText" rows="2" placeholder="নোটিশের লেখা"></textarea>
-        <div id="ntErr" class="msg-err"></div>
-        <button class="btn" id="ntBtn">নোটিশ পাঠান</button>
-        <div class="note" style="margin-top:8px;margin-bottom:0">নোটিশ দিলে সবার নোটিফিকেশন বক্সে যাবে।</div>
-      </div>
-      <h3 class="paneTitle">🔔 আমার নোটিফিকেশন</h3>
-      <div id="notifList"><div class="empty">লোড হচ্ছে...</div></div>
-    </section>
-
-    <section id="paneChat" class="pane chat-pane">
-      <aside>
-        <h3>গ্রামবাসীরা</h3>
-        <div id="memberList"></div>
-      </aside>
-      <section class="chatWrap">
-        <div id="chatHead"><div class="cName">একজন সদস্য বেছে নিন</div></div>
-        <div id="messages"><div class="empty">তালিকা থেকে কাউকে বেছে নিয়ে মেসেজ শুরু করুন</div></div>
-        <form id="sendForm" class="hidden">
-          <input id="msgInput" placeholder="মেসেজ লিখুন..." autocomplete="off">
-          <button type="submit">পাঠান</button>
-        </form>
-      </section>
-    </section>
-
   </div>
-
-  <nav id="bottomNav">
-    <button class="navBtn active" data-tab="paneHome">🏠<br>হোম</button>
-    <button class="navBtn" data-tab="paneEvent">📅<br>ইভেন্ট</button>
-    <button class="navBtn" data-tab="paneNotif">🔔<br>নোটিফিকেশন <span id="notifBadge" class="badge hidden">0</span></button>
-    <button class="navBtn" data-tab="paneChat">💬<br>মেসেঞ্জার</button>
-  </nav>
 </div>
 
 <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
@@ -224,21 +133,11 @@ const FV = firebase.firestore.FieldValue;
 let me = null;
 let currentChat = null;
 let usersCache = [];
-let postsCache = [];
-let eventsCache = [];
-let notifsCache = [];
-let unsubUsers = null, unsubMsgs = null, unsubPosts = null, unsubEvents = null, unsubNotices = null, unsubNotifs = null;
+let unsubUsers = null, unsubMsgs = null;
 let busyRegister = false;
-let pendingImage = "";
 
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-
-function fmt(ts) {
-  if (!ts) return '';
-  try { return ts.toDate().toLocaleString('bn-BD', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }); }
-  catch (e) { return ''; }
-}
 
 function friendlyErr(e) {
   const c = e.code || '';
@@ -248,7 +147,7 @@ function friendlyErr(e) {
   if (c === 'auth/user-not-found' || c === 'auth/wrong-password' || c === 'auth/invalid-credential') return 'ইমেইল বা পাসওয়ার্ড ভুল';
   if (c === 'auth/operation-not-allowed') return 'ইমেইল লগইন চালু নেই (Firebase সেটিং দেখুন)';
   if (c === 'auth/unauthorized-domain') return 'এই ডোমেইন Firebase-এ যোগ করা হয়নি';
-  if (c === 'permission-denied') return 'অনুমতি নেই। Firestore Rules Publish করেছেন তো?';
+  if (c === 'permission-denied') return 'অনুমতি নেই (Firestore Rules দেখুন)';
   return 'সমস্যা হয়েছে: ' + (e.message || c);
 }
 
@@ -262,22 +161,6 @@ function showApp() {
   $('myInfo').textContent = `${me.name}  •  📍 ${me.location} 🔒`;
 }
 
-function showTab(tabId) {
-  document.querySelectorAll('.pane').forEach(p => p.classList.toggle('active', p.id === tabId));
-  document.querySelectorAll('.navBtn').forEach(b => b.classList.toggle('active', b.dataset.tab === tabId));
-  if (tabId === 'paneNotif') markAllRead();
-}
-document.querySelectorAll('.navBtn').forEach(b => { b.onclick = () => showTab(b.dataset.tab); });
-
-async function notifyAll(text, type) {
-  if (!usersCache.length) return;
-  try {
-    await Promise.all(usersCache.map(u =>
-      db.collection('notifications').add({ toUid: u.uid, text, type: type || 'info', read: false, createdAt: FV.serverTimestamp() })
-    ));
-  } catch (e) { console.error(e); }
-}
-
 $('toRegBtn').onclick = () => { $('loginBox').classList.add('hidden'); $('regBox').classList.remove('hidden'); };
 $('toLoginBtn').onclick = () => { $('regBox').classList.add('hidden'); $('loginBox').classList.remove('hidden'); };
 
@@ -288,6 +171,7 @@ $('regBtn').onclick = async () => {
   const pass = $('regPass').value;
   $('regErr').textContent = '';
   if (!name || !loc || !email || !pass) { $('regErr').textContent = 'সব ঘর পূরণ করুন'; return; }
+
   $('regBtn').disabled = true;
   busyRegister = true;
   try {
@@ -310,8 +194,11 @@ $('loginBtn').onclick = async () => {
   const pass = $('loginPass').value;
   $('loginErr').textContent = '';
   if (!email || !pass) { $('loginErr').textContent = 'ইমেইল ও পাসওয়ার্ড দিন'; return; }
-  try { await auth.signInWithEmailAndPassword(email, pass); }
-  catch (e) { $('loginErr').textContent = friendlyErr(e); }
+  try {
+    await auth.signInWithEmailAndPassword(email, pass);
+  } catch (e) {
+    $('loginErr').textContent = friendlyErr(e);
+  }
 };
 
 auth.onAuthStateChanged(user => {
@@ -333,10 +220,6 @@ async function enterApp(user) {
     await setOnline(true);
     showApp();
     startUsers();
-    startPosts();
-    startEvents();
-    startNotices();
-    startNotifications();
   } catch (e) {
     $('loginErr').textContent = friendlyErr(e);
     await auth.signOut();
@@ -380,7 +263,9 @@ function renderMembers() {
         <div class="mLoc">📍 ${esc(u.location)}</div>
       </div>
     </div>`).join('');
-  box.querySelectorAll('.member').forEach(el => { el.onclick = () => openChat(el.dataset.uid); });
+  box.querySelectorAll('.member').forEach(el => {
+    el.onclick = () => openChat(el.dataset.uid);
+  });
 }
 
 async function openChat(uid) {
@@ -388,10 +273,12 @@ async function openChat(uid) {
   if (!u) return;
   const chatId = [me.uid, uid].sort().join('_');
   currentChat = { uid, chatId };
+
   $('chatHead').innerHTML = `<div class="cName">${esc(u.name)}</div><div class="cLoc">📍 ${esc(u.location)}</div>`;
   $('sendForm').classList.remove('hidden');
   $('messages').innerHTML = '<div class="empty">লোড হচ্ছে...</div>';
   renderMembers();
+
   try {
     await db.collection('chats').doc(chatId)
       .set({ participants: [me.uid, uid].sort() }, { merge: true });
@@ -399,6 +286,7 @@ async function openChat(uid) {
     $('messages').innerHTML = `<div class="empty">চ্যাট খোলা যায়নি: ${esc(friendlyErr(e))}</div>`;
     return;
   }
+
   if (unsubMsgs) unsubMsgs();
   unsubMsgs = db.collection('chats').doc(chatId).collection('messages')
     .orderBy('createdAt')
@@ -435,316 +323,14 @@ $('sendForm').onsubmit = async e => {
   }
 };
 
-$('postImage').onchange = e => {
-  const file = e.target.files[0];
-  if (!file) return;
-  const reader = new FileReader();
-  reader.onload = ev => {
-    const img = new Image();
-    img.onload = () => {
-      const max = 900;
-      let w = img.width, h = img.height;
-      if (w > max || h > max) {
-        const scale = max / Math.max(w, h);
-        w = Math.round(w * scale); h = Math.round(h * scale);
-      }
-      const canvas = document.createElement('canvas');
-      canvas.width = w; canvas.height = h;
-      canvas.getContext('2d').drawImage(img, 0, 0, w, h);
-      pendingImage = canvas.toDataURL('image/jpeg', 0.72);
-      const prev = $('postPreview');
-      prev.src = pendingImage;
-      prev.classList.remove('hidden');
-    };
-    img.src = ev.target.result;
-  };
-  reader.readAsDataURL(file);
-};
-
-function startPosts() {
-  if (unsubPosts) unsubPosts();
-  unsubPosts = db.collection('posts').orderBy('createdAt', 'desc').limit(50)
-    .onSnapshot(snap => {
-      postsCache = [];
-      snap.forEach(d => postsCache.push({ id: d.id, ...d.data() }));
-      renderFeed();
-    }, err => {
-      $('feed').innerHTML = `<div class="empty">পোস্ট লোড করা যায়নি: ${esc(friendlyErr(err))}</div>`;
-    });
-}
-
-function renderFeed() {
-  const box = $('feed');
-  if (!postsCache.length) {
-    box.innerHTML = '<div class="empty">এখনো কোনো পোস্ট নেই। প্রথম পোস্ট করুন!</div>';
-    return;
-  }
-  box.innerHTML = postsCache.map(p => {
-    const liked = (p.likes || []).includes(me.uid);
-    const comments = p.comments || [];
-    const commentsHtml = comments.length
-      ? comments.map(c => `<div class="commentItem"><b>${esc(c.name)}</b>: ${esc(c.text)} <small>(${c.t ? new Date(c.t).toLocaleTimeString('bn-BD', { hour: '2-digit', minute: '2-digit' }) : ''})</small></div>`).join('')
-      : '<div class="mLoc">এখনো কমেন্ট নেই</div>';
-    return `
-    <div class="postCard">
-      <div class="pHead">
-        <div class="avatar">${esc((p.name || '?').charAt(0))}</div>
-        <div><b>${esc(p.name)}</b><div class="mLoc">📍 ${esc(p.location || '')} • ${fmt(p.createdAt)}</div></div>
-        <div class="spacer"></div>
-        ${p.uid === me.uid ? `<button class="delBtn delPost" data-id="${p.id}">🗑 মুছুন</button>` : ''}
-      </div>
-      ${p.text ? `<div class="pText">${esc(p.text)}</div>` : ''}
-      ${p.image ? `<img class="postImg" src="${esc(p.image)}" alt="">` : ''}
-      <div class="pActions">
-        <button class="actBtn likeBtn ${liked ? 'liked' : ''}" data-id="${p.id}">❤️ লাইক (${(p.likes || []).length})</button>
-        <button class="actBtn cToggle" data-id="${p.id}">💬 কমেন্ট (${comments.length})</button>
-      </div>
-      <div class="commentsBox hidden" id="comments-${p.id}">
-        ${commentsHtml}
-        <div class="commentRow">
-          <input class="cInput" placeholder="কমেন্ট লিখুন..." autocomplete="off">
-          <button class="btn small cSend" data-id="${p.id}">পাঠান</button>
-        </div>
-      </div>
-    </div>`;
-  }).join('');
-
-  box.querySelectorAll('.likeBtn').forEach(btn => {
-    btn.onclick = async () => {
-      const p = postsCache.find(x => x.id === btn.dataset.id);
-      if (!p) return;
-      const liked = (p.likes || []).includes(me.uid);
-      try {
-        await db.collection('posts').doc(p.id).update({
-          likes: liked ? FV.arrayRemove(me.uid) : FV.arrayUnion(me.uid)
-        });
-        if (!liked && p.uid !== me.uid) {
-          db.collection('notifications').add({
-            toUid: p.uid, text: `❤️ ${me.name} আপনার পোস্ট লাইক করেছে`,
-            type: 'like', read: false, createdAt: FV.serverTimestamp()
-          }).catch(() => {});
-        }
-      } catch (err) { alert(friendlyErr(err)); }
-    };
-  });
-
-  box.querySelectorAll('.cToggle').forEach(btn => {
-    btn.onclick = () => {
-      const el = document.getElementById('comments-' + btn.dataset.id);
-      if (el) el.classList.toggle('hidden');
-    };
-  });
-
-  box.querySelectorAll('.cSend').forEach(btn => {
-    btn.onclick = async () => {
-      const wrap = btn.closest('.commentsBox');
-      const input = wrap.querySelector('.cInput');
-      const text = input.value.trim();
-      if (!text) return;
-      btn.disabled = true;
-      try {
-        await db.collection('posts').doc(btn.dataset.id).update({
-          comments: FV.arrayUnion({ uid: me.uid, name: me.name, text, t: Date.now() })
-        });
-        input.value = '';
-        const p = postsCache.find(x => x.id === btn.dataset.id);
-        if (p && p.uid !== me.uid) {
-          db.collection('notifications').add({
-            toUid: p.uid, text: `💬 ${me.name} আপনার পোস্টে কমেন্ট করেছে: ${text}`,
-            type: 'comment', read: false, createdAt: FV.serverTimestamp()
-          }).catch(() => {});
-        }
-      } catch (err) { alert(friendlyErr(err)); }
-      btn.disabled = false;
-    };
-  });
-
-  box.querySelectorAll('.delPost').forEach(btn => {
-    btn.onclick = async () => {
-      if (!confirm('পোস্টটি মুছে ফেলবেন?')) return;
-      try { await db.collection('posts').doc(btn.dataset.id).delete(); }
-      catch (err) { alert(friendlyErr(err)); }
-    };
-  });
-}
-
-$('postBtn').onclick = async () => {
-  const text = $('postText').value.trim();
-  $('postErr').textContent = '';
-  if (!text && !pendingImage) { $('postErr').textContent = 'লেখা বা ছবি দিন'; return; }
-  $('postBtn').disabled = true;
-  try {
-    await db.collection('posts').add({
-      uid: me.uid, name: me.name, location: me.location,
-      text, image: pendingImage, likes: [], comments: [],
-      createdAt: FV.serverTimestamp()
-    });
-    $('postText').value = '';
-    pendingImage = '';
-    $('postImage').value = '';
-    $('postPreview').classList.add('hidden');
-  } catch (e) {
-    $('postErr').textContent = friendlyErr(e);
-  }
-  $('postBtn').disabled = false;
-};
-
-function startEvents() {
-  if (unsubEvents) unsubEvents();
-  unsubEvents = db.collection('events').orderBy('date')
-    .onSnapshot(snap => {
-      eventsCache = [];
-      snap.forEach(d => eventsCache.push({ id: d.id, ...d.data() }));
-      renderEvents();
-    }, err => {
-      $('eventList').innerHTML = `<div class="empty">ইভেন্ট লোড করা যায়নি: ${esc(friendlyErr(err))}</div>`;
-    });
-}
-
-function renderEvents() {
-  const box = $('eventList');
-  if (!eventsCache.length) {
-    box.innerHTML = '<div class="empty">এখনো কোনো ইভেন্ট নেই। প্রথম ইভেন্ট যোগ করুন!</div>';
-    return;
-  }
-  box.innerHTML = eventsCache.map(ev => `
-    <div class="postCard">
-      <div class="pHead">
-        <div><b>${esc(ev.title)}</b><div class="mLoc">📅 ${esc(ev.date || '')}${ev.time ? ' • ' + esc(ev.time) : ''}</div></div>
-        <div class="spacer"></div>
-        ${ev.createdBy === me.uid ? `<button class="delBtn delEvent" data-id="${ev.id}">🗑 মুछুন</button>` : ''}
-      </div>
-      <div class="pText">📍 ${esc(ev.place || '')}</div>
-      ${ev.desc ? `<div class="pText" style="margin-top:6px">${esc(ev.desc)}</div>` : ''}
-      <div class="mLoc" style="margin-top:8px">দিয়েছেন: ${esc(ev.createdByName || '')}</div>
-    </div>`).join('');
-  box.querySelectorAll('.delEvent').forEach(btn => {
-    btn.onclick = async () => {
-      if (!confirm('ইভেন্টটি মুছে ফেলবেন?')) return;
-      try { await db.collection('events').doc(btn.dataset.id).delete(); }
-      catch (err) { alert(friendlyErr(err)); }
-    };
-  });
-}
-
-$('evBtn').onclick = async () => {
-  const title = $('evTitle').value.trim();
-  const date = $('evDate').value;
-  const time = $('evTime').value;
-  const place = $('evPlace').value.trim();
-  const desc = $('evDesc').value.trim();
-  $('evErr').textContent = '';
-  if (!title || !date || !place) { $('evErr').textContent = 'নাম, তারিখ ও জায়গা দিন'; return; }
-  $('evBtn').disabled = true;
-  try {
-    await db.collection('events').add({
-      title, date, time, place, desc,
-      createdBy: me.uid, createdByName: me.name,
-      createdAt: FV.serverTimestamp()
-    });
-    $('evTitle').value = ''; $('evDate').value = ''; $('evTime').value = '';
-    $('evPlace').value = ''; $('evDesc').value = '';
-    await notifyAll(`📅 নতুন ইভেন্ট: ${title} (${date})`, 'event');
-  } catch (e) {
-    $('evErr').textContent = friendlyErr(e);
-  }
-  $('evBtn').disabled = false;
-};
-
-function startNotices() {
-  if (unsubNotices) unsubNotices();
-  unsubNotices = db.collection('notices').orderBy('createdAt', 'desc').limit(1)
-    .onSnapshot(snap => {
-      const banner = $('latestNotice');
-      if (snap.empty) { banner.classList.add('hidden'); return; }
-      const n = snap.docs[0].data();
-      banner.innerHTML = `<b>📢 ${esc(n.title)}</b><div>${esc(n.text)}</div><small>${fmt(n.createdAt)} • ${esc(n.createdByName || '')}</small>`;
-      banner.classList.remove('hidden');
-    }, err => console.error(err));
-}
-
-$('ntBtn').onclick = async () => {
-  const title = $('ntTitle').value.trim();
-  const text = $('ntText').value.trim();
-  $('ntErr').textContent = '';
-  if (!title || !text) { $('ntErr').textContent = 'শিরোনাম ও লেখা দুটোই দিন'; return; }
-  $('ntBtn').disabled = true;
-  try {
-    await db.collection('notices').add({
-      title, text, createdBy: me.uid, createdByName: me.name,
-      createdAt: FV.serverTimestamp()
-    });
-    $('ntTitle').value = ''; $('ntText').value = '';
-    await notifyAll(`📢 ${title}: ${text}`, 'notice');
-  } catch (e) {
-    $('ntErr').textContent = friendlyErr(e);
-  }
-  $('ntBtn').disabled = false;
-};
-
-function startNotifications() {
-  if (unsubNotifs) unsubNotifs();
-  unsubNotifs = db.collection('notifications').where('toUid', '==', me.uid)
-    .onSnapshot(snap => {
-      notifsCache = [];
-      snap.forEach(d => notifsCache.push({ id: d.id, ...d.data() }));
-      notifsCache.sort((a, b) => {
-        const ta = a.createdAt && a.createdAt.toMillis ? a.createdAt.toMillis() : 0;
-        const tb = b.createdAt && b.createdAt.toMillis ? b.createdAt.toMillis() : 0;
-        return tb - ta;
-      });
-      const unread = notifsCache.filter(n => !n.read).length;
-      const badge = $('notifBadge');
-      if (unread > 0) { badge.textContent = unread; badge.classList.remove('hidden'); }
-      else { badge.classList.add('hidden'); }
-      renderNotifs();
-    }, err => console.error(err));
-}
-
-function renderNotifs() {
-  const box = $('notifList');
-  if (!notifsCache.length) {
-    box.innerHTML = '<div class="empty">কোনো নোটিফিকেশন নেই</div>';
-    return;
-  }
-  box.innerHTML = notifsCache.map(n => `
-    <div class="notifItem ${n.read ? '' : 'unread'}">
-      ${esc(n.text)}
-      <div class="mLoc">${fmt(n.createdAt)}</div>
-    </div>`).join('');
-}
-
-async function markAllRead() {
-  const unread = notifsCache.filter(n => !n.read);
-  for (const n of unread) {
-    try { await db.collection('notifications').doc(n.id).update({ read: true }); }
-    catch (e) {}
-  }
-}
-
-// ===== লগআউট — পারমিশন দিয়ে তারপর লগআউট হবে =====
 $('logoutBtn').onclick = async () => {
-  const ok = confirm("⚠️ আপনি কি সত্যিই লগআউট করতে চান?\n\nOK চাপলে লগআউট হবে।\nCancel চাপলে লগইন অবস্থায় থাকবেন।");
-  if (!ok) return;
-
   await setOnline(false);
   if (unsubUsers) unsubUsers();
   if (unsubMsgs) unsubMsgs();
-  if (unsubPosts) unsubPosts();
-  if (unsubEvents) unsubEvents();
-  if (unsubNotices) unsubNotices();
-  if (unsubNotifs) unsubNotifs();
   me = null; currentChat = null; usersCache = [];
-  postsCache = []; eventsCache = []; notifsCache = [];
-  pendingImage = '';
   $('messages').innerHTML = '<div class="empty">তালিকা থেকে কাউকে বেছে নিয়ে মেসেজ শুরু করুন</div>';
   $('chatHead').innerHTML = '<div class="cName">একজন সদস্য বেছে নিন</div>';
   $('sendForm').classList.add('hidden');
-  $('feed').innerHTML = '';
-  $('eventList').innerHTML = '';
-  $('notifList').innerHTML = '';
-  $('notifBadge').classList.add('hidden');
-  showTab('paneHome');
   await auth.signOut();
 };
 
